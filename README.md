@@ -22,9 +22,9 @@ The goal of this project was to implement the core mechanics of chess while crea
 
 # Technologies
 
-- Python – Main programming language.
+- Python - Main programming language.
 
-- Pygame – Graphics and user interface.
+- Pygame - Graphics and user interface.
 
 # Installation
 
